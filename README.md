@@ -28,5 +28,3 @@ The system prevents double booking by checking time conflicts.
 - Mini Audi – 100 seats
 - R&D Hall – 200 seats
 
-## Author
-Mohamed Namis
